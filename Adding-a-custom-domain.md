@@ -4,7 +4,7 @@
 2.  Add the domain to Heroku (e.g. `heroku domiains:add customdomain.com`)
 3.  Set up a CNAME record for your domain pointing to openplans.org
 
-*(if you have embedded shareabouts)*
+    *(if you have embedded shareabouts)*
 
 4.  Ensure that your embedded shareabouts map is using the same domain as the
     custom domain. E.g., if your custom domain is `rainbowcity.org` or
